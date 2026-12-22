@@ -1,0 +1,54 @@
+[submodule "submodules/cimgen_old_cgmes_schema"]
+	path = submodules/cimgen_old_cgmes_schema
+	url = https://github.com/sogno-platform/cimgen.git
+	shallow = true
+[submodule "submodules/cgmes2.4"]
+	path = submodules/cgmes2.4
+	url = https://github.com/entsoe/application-profiles-library.git
+	branch = cgmes2.4
+	shallow = true
+[submodule "submodules/cgmes3.0"]
+	path = submodules/cgmes3.0
+	url = https://github.com/entsoe/application-profiles-library.git
+	branch = cgmes3.0
+	shallow = true
+[submodule "submodules/ncp2.2"]
+	path = submodules/ncp2.2
+	url = https://github.com/entsoe/application-profiles-library.git
+	branch = ncp2.2
+	shallow = true
+[submodule "submodules/ncp2.3.0"]
+	path = submodules/ncp2.3.0
+	url = https://github.com/entsoe/application-profiles-library.git
+	branch = ncp2.3.0
+	shallow = true
+[submodule "submodules/ncp2.3.1"]
+	path = submodules/ncp2.3.1
+	url = https://github.com/entsoe/application-profiles-library.git
+	branch = ncp2.3.1
+	shallow = true
+[submodule "submodules/ncp2.3.2"]
+	path = submodules/ncp2.3.2
+	url = https://github.com/entsoe/application-profiles-library.git
+	branch = ncp2.3.2
+	shallow = true
+[submodule "submodules/ncp2.4.0"]
+	path = submodules/ncp2.4.0
+	url = https://github.com/entsoe/application-profiles-library.git
+	branch = ncp2.4.0
+	shallow = true
+[submodule "submodules/ncp-2.4.1"]
+	path = submodules/ncp-2.4.1
+	url = https://github.com/entsoe/application-profiles-library.git
+	branch = ncp-2.4.1
+	shallow = true
+[submodule "submodules/ncp-2.4.2"]
+	path = submodules/ncp-2.4.2
+	url = https://github.com/entsoe/application-profiles-library.git
+	branch = ncp-2.4.2
+	shallow = true
+[submodule "submodules/ncp-2.5.0"]
+	path = submodules/ncp-2.5.0
+	url = https://github.com/entsoe/application-profiles-library.git
+	branch = ncp-2.5.0
+	shallow = true
