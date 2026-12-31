@@ -1,0 +1,13 @@
+# SPDX-FileCopyrightText: 2026 SOGNO
+#
+# SPDX-License-Identifier: Apache-2.0
+
+version = 1
+SPDX-PackageName = "cimgen_test"
+SPDX-PackageSupplier = "Organization: LF Energy (https://lfenergy.org)"
+SPDX-PackageDownloadLocation = "https://github.com/tom-hg57/cimgen_test"
+
+[[annotations]]
+path = [".gitmodules", "gotests/go.sum"]
+SPDX-FileCopyrightText = "2026 SOGNO"
+SPDX-License-Identifier = "Apache-2.0"

@@ -1,0 +1,44 @@
+# SPDX-FileCopyrightText: 2026 SOGNO
+#
+# SPDX-License-Identifier: Apache-2.0
+
+name: Go Tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  gotests:
+    name: Go Tests
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout cimgen
+        uses: actions/checkout@v7
+        with:
+          repository: sogno-platform/cimgen
+          submodules: recursive
+
+      - name: Checkout cimgen_test
+        uses: actions/checkout@v7
+        with:
+          path: cimgen_test
+
+      - name: Set up Go
+        uses: actions/setup-go@v7
+        with:
+          go-version: '1.26'
+          cache: true
+          cache-dependency-path: cimgen-go/go.sum
+
+      - name: Install dependencies
+        run: go -C cimgen-go mod tidy
+
+      - name: Build
+        run: go -C cimgen-go build -v ./...
+
+      - name: Run Go tests
+        run: go -C cimgen_test/gotests test -v ./...

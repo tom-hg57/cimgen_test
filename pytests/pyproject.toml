@@ -1,0 +1,14 @@
+# SPDX-FileCopyrightText: 2026 SOGNO
+#
+# SPDX-License-Identifier: Apache-2.0
+
+[project]
+name = "cimgen-pytests"
+version = "0.1.0"
+description = "Pytests for cimgen"
+license = "Apache-2.0"
+requires-python = ">=3.11"
+dependencies = [
+    "pytest",
+    "pytest-xdist",
+]
